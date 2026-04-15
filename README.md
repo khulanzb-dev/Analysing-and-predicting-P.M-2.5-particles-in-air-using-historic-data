@@ -1,0 +1,2 @@
+# Analysing-and-predicting-P.M-2.5-particles-in-air-using-historic-data
+ This repository contains the implementation of an end-to-end air pollution forecasting pipeline for predicting next-day PM2.5 concentrations. The project applies classical machine learning models, ensemble methods, time series models, and deep learning techniques to evaluate their predictive performance on urban air quality data.
